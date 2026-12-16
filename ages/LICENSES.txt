@@ -1,6 +1,9 @@
 Ages
 
-This game uses Godot Engine.
+This game is made with Godot Engine and uses the Rubik font.
+
+
+========== Godot Engine ==========
 
 Copyright (c) 2014-present Godot Engine contributors (see AUTHORS.md).
 Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
@@ -24,500 +27,603 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-Third-party components of the engine
+========== Rubik font (SIL Open Font License 1.1) ==========
+
+Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+========== Third-party parts of Godot Engine ==========
+
 
 Godot Engine
-  License: Expat
-  (c) 2014-present, Godot Engine contributors
-  (c) 2007-2014, Juan Linietsky, Ariel Manzur
+    Copyright 2014-present, Godot Engine contributors
+    Copyright 2007-2014, Juan Linietsky, Ariel Manzur
+    License: Expat
 
 Bullet Continuous Collision Detection and Physics Library
-  License: Expat and Zlib
-  (c) 2011, Ole Kniemeyer, MAXON, www.maxon.net
-  (c) 2014-present, Godot Engine contributors
-  (c) 2007-2014, Juan Linietsky, Ariel Manzur
-  License: Expat and Zlib
-  (c) 2003-2008, Erwin Coumans
-  (c) 2014-present, Godot Engine contributors
-  (c) 2007-2014, Juan Linietsky, Ariel Manzur
-  License: Expat and Zlib
-  (c) 2007, Starbreeze Studios
-  (c) 2014-present, Godot Engine contributors
-  (c) 2007-2014, Juan Linietsky, Ariel Manzur
+    Copyright 2011, Ole Kniemeyer, MAXON, www.maxon.net
+    Copyright 2014-present, Godot Engine contributors
+    Copyright 2007-2014, Juan Linietsky, Ariel Manzur
+    License: Expat and Zlib
+    Copyright 2003-2008, Erwin Coumans
+    Copyright 2014-present, Godot Engine contributors
+    Copyright 2007-2014, Juan Linietsky, Ariel Manzur
+    License: Expat and Zlib
+    Copyright 2007, Starbreeze Studios
+    Copyright 2014-present, Godot Engine contributors
+    Copyright 2007-2014, Juan Linietsky, Ariel Manzur
+    License: Expat and Zlib
 
 Linux AppStream Metadata File
-  License: CC0-1.0
-  (c) 2017-2022, Rémi Verschelde
+    Copyright 2017-2022, Rémi Verschelde
+    License: CC0-1.0
 
 Godot Engine logo
-  License: CC-BY-4.0
-  (c) 2017, Andrea Calabró
+    Copyright 2017, Andrea Calabró
+    License: CC-BY-4.0
 
 Betsy
-  License: Expat
-  (c) 2020-2022, Matias N. Goldberg
+    Copyright 2020-2022, Matias N. Goldberg
+    License: Expat
 
 Chipmunk2D Joint Constraints
-  License: Expat
-  (c) 2007, Scott Lembcke
+    Copyright 2007, Scott Lembcke
+    License: Expat
 
 Open Dynamics Engine
-  License: BSD-3-clause
-  (c) 2001-2003, Russell L. Smith, Alen Ladavac, Nguyen Binh
+    Copyright 2001-2003, Russell L. Smith, Alen Ladavac, Nguyen Binh
+    License: BSD-3-clause
 
 Jolt Physics
-  License: Expat
-  (c) 2021, Jorrit Rouwe
-  (c) 2014-present, Godot Engine contributors
-  (c) 2007-2014, Juan Linietsky, Ariel Manzur
-  License: Expat
-  (c) 2021, Jorrit Rouwe
+    Copyright 2021, Jorrit Rouwe
+    Copyright 2014-present, Godot Engine contributors
+    Copyright 2007-2014, Juan Linietsky, Ariel Manzur
+    License: Expat
+    Copyright 2021, Jorrit Rouwe
+    License: Expat
 
 Joint Non-Local Means (JNLM) denoiser
-  License: Expat
-  (c) 2020, Manuel Prandini
-  (c) 2014-present, Godot Engine contributors
-  (c) 2007-2014, Juan Linietsky, Ariel Manzur
+    Copyright 2020, Manuel Prandini
+    Copyright 2014-present, Godot Engine contributors
+    Copyright 2007-2014, Juan Linietsky, Ariel Manzur
+    License: Expat
 
 The Android Open Source Project
-  License: Apache-2.0
-  (c) 2016-2020, The Android Open Source Project
+    Copyright 2016-2020, The Android Open Source Project
+    License: Apache-2.0
 
 ProcessPhoenix
-  License: Apache-2.0
-  (c) 2015, Jake Wharton
+    Copyright 2015, Jake Wharton
+    License: Apache-2.0
 
 Robert Penner's Easing Functions
-  License: Expat
-  (c) 2001, Robert Penner
-  (c) 2014-present, Godot Engine contributors
-  (c) 2007-2014, Juan Linietsky, Ariel Manzur
+    Copyright 2001, Robert Penner
+    Copyright 2014-present, Godot Engine contributors
+    Copyright 2007-2014, Juan Linietsky, Ariel Manzur
+    License: Expat
 
 CozyCubeGames' trail and lines plugin
-  License: Expat
-  (c) 2024, CozyCubeGames
+    Copyright 2024, CozyCubeGames
+    License: Expat
 
 NVidia's FXAA 3.11, simplified by Simon Rodriguez
-  License: BSD-3-clause and Expat
-  (c) 2014-2015, NVIDIA CORPORATION
-  (c) 2017 Simon Rodriguez
+    Copyright 2014-2015, NVIDIA CORPORATION
+    Copyright 2017 Simon Rodriguez
+    License: BSD-3-clause and Expat
 
 Intel ASSAO and related files
-  License: Expat
-  (c) 2016, Intel Corporation
+    Copyright 2016, Intel Corporation
+    License: Expat
 
 Temporal Anti-Aliasing resolve implementation
-  License: Expat
-  (c) 2016, Panos Karabelas
+    Copyright 2016, Panos Karabelas
+    License: Expat
 
 Subpixel Morphological Antialiasing
-  License: Expat
-  (c) 2013, Jorge Jimenez
-  (c) 2013, Jose I. Echevarria
-  (c) 2013, Belen Masia
-  (c) 2013, Fernando Navarro
-  (c) 2013, Diego Gutierrez
+    Copyright 2013, Jorge Jimenez
+    Copyright 2013, Jose I. Echevarria
+    Copyright 2013, Belen Masia
+    Copyright 2013, Fernando Navarro
+    Copyright 2013, Diego Gutierrez
+    License: Expat
 
 AccessKit
-  License: Expat
-  (c) 2023, The AccessKit Authors.
+    Copyright 2023, The AccessKit Authors.
+    License: Expat
 
 AMD FidelityFX Super Resolution
-  License: Expat
-  (c) 2021, Advanced Micro Devices, Inc.
+    Copyright 2021, Advanced Micro Devices, Inc.
+    License: Expat
 
 AMD FidelityFX Super Resolution 2
-  License: Expat
-  (c) 2022-2023, Advanced Micro Devices, Inc.
+    Copyright 2022-2023, Advanced Micro Devices, Inc.
+    License: Expat
 
 ANGLE
-  License: BSD-3-clause
-  (c) 2018, The ANGLE Project Authors.
+    Copyright 2018, The ANGLE Project Authors.
+    License: BSD-3-clause
 
 Arm ASTC Encoder
-  License: Apache-2.0
-  (c) 2011-2025, Arm Limited
+    Copyright 2011-2025, Arm Limited
+    License: Apache-2.0
 
 Basis Universal
-  License: Apache-2.0
-  (c) 2019-2025, Binomial LLC.
+    Copyright 2019-2025, Binomial LLC.
+    License: Apache-2.0
 
 Brotli
-  License: Expat
-  (c) 2009, 2010, 2013-2016 by the Brotli Authors.
+    Copyright 2009, 2010, 2013-2016 by the Brotli Authors.
+    License: Expat
 
 CA certificates
-  License: MPL-2.0
-  (c) Mozilla Contributors
+    Copyright Mozilla Contributors
+    License: MPL-2.0
 
 Clipper2
-  License: BSL-1.0
-  (c) 2010-2025, Angus Johnson
+    Copyright 2010-2025, Angus Johnson
+    License: BSL-1.0
 
 Convection Texture Tools Stand-Alone Kernels
-  License: Expat
-  (c) 2018, Eric Lasota
-  (c) 2018, Microsoft Corp.
+    Copyright 2018, Eric Lasota
+    Copyright 2018, Microsoft Corp.
+    License: Expat
 
 D3D12 Memory Allocator
-  License: Expat
-  (c) 2019-2026, Advanced Micro Devices, Inc.
+    Copyright 2019-2026, Advanced Micro Devices, Inc.
+    License: Expat
 
 DirectX Headers
-  License: Expat
-  (c) Microsoft Corporation
+    Copyright Microsoft Corporation
+    License: Expat
 
 doctest
-  License: Expat
-  (c) 2016-2023, Viktor Kirilov
+    Copyright 2016-2023, Viktor Kirilov
+    License: Expat
 
 dr_libs
-  License: Unlicense or MIT-0
-  (c) 2020, David Reid
+    Copyright 2020, David Reid
+    License: Unlicense or MIT-0
 
 Embree
-  License: Apache-2.0
-  (c) 2009-2021 Intel Corporation
+    Copyright 2009-2021 Intel Corporation
+    License: Apache-2.0
 
 ENet
-  License: Expat
-  (c) 2002-2024, Lee Salzman
+    Copyright 2002-2024, Lee Salzman
+    License: Expat
 
 etcpak
-  License: BSD-3-clause
-  (c) 2013-2026, Bartosz Taudul
+    Copyright 2013-2026, Bartosz Taudul
+    License: BSD-3-clause
 
 DroidSans font
-  License: Apache-2.0
-  (c) 2008, The Android Open Source Project
+    Copyright 2008, The Android Open Source Project
+    License: Apache-2.0
 
 Inter font
-  License: OFL-1.1
-  (c) 2016, The Inter Project Authors
+    Copyright 2016, The Inter Project Authors
+    License: OFL-1.1
 
 JetBrains Mono font
-  License: OFL-1.1
-  (c) 2020, JetBrains s.r.o.
+    Copyright 2020, JetBrains s.r.o.
+    License: OFL-1.1
 
 Noto Sans font
-  License: OFL-1.1
-  (c) 2012, Google Inc.
+    Copyright 2012, Google Inc.
+    License: OFL-1.1
 
 Open Sans font
-  License: OFL-1.1
-  (c) 2020, The Open Sans Project Authors
+    Copyright 2020, The Open Sans Project Authors
+    License: OFL-1.1
 
 Vazirmatn font
-  License: OFL-1.1
-  (c) 2015, The Vazirmatn Project Authors.
+    Copyright 2015, The Vazirmatn Project Authors.
+    License: OFL-1.1
 
 The FreeType Project
-  License: FTL
-  (c) 1996-2026, David Turner, Robert Wilhelm, and Werner Lemberg.
+    Copyright 1996-2026, David Turner, Robert Wilhelm, and Werner Lemberg.
+    License: FTL
 
 GamepadMotionHelpers
-  License: Expat
-  (c) 2020-2023, Julian "Jibb" Smart
+    Copyright 2020-2023, Julian "Jibb" Smart
+    License: Expat
 
 glad
-  License: CC0-1.0 and Apache-2.0
-  (c) 2013-2022, David Herberth
-  (c) 2013-2020, The Khronos Group Inc.
+    Copyright 2013-2022, David Herberth
+    Copyright 2013-2020, The Khronos Group Inc.
+    License: CC0-1.0 and Apache-2.0
 
 glslang
-  License: glslang
-  (c) 2015-2020, Google, Inc.
-  (c) 2014-2020, The Khronos Group Inc
-  (c) 2002, NVIDIA Corporation.
+    Copyright 2015-2020, Google, Inc.
+    Copyright 2014-2020, The Khronos Group Inc
+    Copyright 2002, NVIDIA Corporation.
+    License: glslang
 
 Graphite engine
-  License: Expat
-  (c) 2010, SIL International
+    Copyright 2010, SIL International
+    License: Expat
 
 Grisu2 float serialization algorithm
-  License: Expat and Apache-2.0
-  (c) 2009, Florian Loitsch
-  (c) 2018-2023, The simdjson authors
+    Copyright 2009, Florian Loitsch
+    Copyright 2018-2023, The simdjson authors
+    License: Expat and Apache-2.0
 
 HarfBuzz text shaping library
-  License: HarfBuzz
-  (c) 2010-2022, Google, Inc.
-  (c) 2015-2020, Ebrahim Byagowi
-  (c) 2019,2020, Facebook, Inc.
-  (c) 2012, 2015, Mozilla Foundation
-  (c) 2011, Codethink Limited
-  (c) 2008, 2010, Nokia Corporation and/or its subsidiary(-ies)
-  (c) 2009, Keith Stribley
-  (c) 2011, Martin Hosken and SIL International
-  (c) 2007, Chris Wilson
-  (c) 2005-2006, 2020-2023, Behdad Esfahbod
-  (c) 2004, 2007-2010, 2013, 2021-2023, Red Hat, Inc.
-  (c) 1998-2005, David Turner and Werner Lemberg
-  (c) 2016, Igalia, S.L.
-  (c) 2022, Matthias Clasen
-  (c) 2018, 2021, Khaled Hosny
-  (c) 2018-2020, Adobe, Inc.
-  (c) 2013-2015, Alexei Podtelezhnikov
+    Copyright 2010-2022, Google, Inc.
+    Copyright 2015-2020, Ebrahim Byagowi
+    Copyright 2019,2020, Facebook, Inc.
+    Copyright 2012, 2015, Mozilla Foundation
+    Copyright 2011, Codethink Limited
+    Copyright 2008, 2010, Nokia Corporation and/or its subsidiary(-ies)
+    Copyright 2009, Keith Stribley
+    Copyright 2011, Martin Hosken and SIL International
+    Copyright 2007, Chris Wilson
+    Copyright 2005-2006, 2020-2023, Behdad Esfahbod
+    Copyright 2004, 2007-2010, 2013, 2021-2023, Red Hat, Inc.
+    Copyright 1998-2005, David Turner and Werner Lemberg
+    Copyright 2016, Igalia, S.L.
+    Copyright 2022, Matthias Clasen
+    Copyright 2018, 2021, Khaled Hosny
+    Copyright 2018-2020, Adobe, Inc.
+    Copyright 2013-2015, Alexei Podtelezhnikov
+    License: HarfBuzz
 
 International Components for Unicode
-  License: Unicode
-  (c) 1991-2026, Unicode, Inc.
+    Copyright 1991-2026, Unicode, Inc.
+    License: Unicode
 
 libbacktrace
-  License: BSD-3-clause
-  (c) 2012-2021, Free Software Foundation, Inc.
+    Copyright 2012-2021, Free Software Foundation, Inc.
+    License: BSD-3-clause
 
 libjpeg-turbo
-  License: BSD-3-clause and IJG
-  (c) 2009-2025, D. R. Commander
-  (c) 2015, Viktor Szathmáry.
-  (c) 1991-2020, Thomas G. Lane, Guido Vollbeding
+    Copyright 2009-2025, D. R. Commander
+    Copyright 2015, Viktor Szathmáry.
+    Copyright 1991-2020, Thomas G. Lane, Guido Vollbeding
+    License: BSD-3-clause and IJG
 
 KTX
-  License: Apache-2.0
-  (c) 2013-2020, Mark Callow
-  (c) 2010-2020 The Khronos Group, Inc.
+    Copyright 2013-2020, Mark Callow
+    Copyright 2010-2020 The Khronos Group, Inc.
+    License: Apache-2.0
 
 OggVorbis
-  License: BSD-3-clause
-  (c) 2002, Xiph.org Foundation
-  License: BSD-3-clause
-  (c) 2002-2020, Xiph.org Foundation
+    Copyright 2002, Xiph.org Foundation
+    License: BSD-3-clause
+    Copyright 2002-2020, Xiph.org Foundation
+    License: BSD-3-clause
 
 libpng
-  License: Zlib
-  (c) 1995-2026, The PNG Reference Library Authors.
-  (c) 2018-2026, Cosmin Truta.
-  (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson.
-  (c) 1996-1997, Andreas Dilger.
-  (c) 1995-1996, Guy Eric Schalnat, Group 42, Inc.
+    Copyright 1995-2026, The PNG Reference Library Authors.
+    Copyright 2018-2026, Cosmin Truta.
+    Copyright 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson.
+    Copyright 1996-1997, Andreas Dilger.
+    Copyright 1995-1996, Guy Eric Schalnat, Group 42, Inc.
+    License: Zlib
 
 OggTheora
-  License: BSD-3-clause
-  (c) 2002-2009, Xiph.org Foundation
+    Copyright 2002-2009, Xiph.org Foundation
+    License: BSD-3-clause
 
 WebP codec
-  License: BSD-3-clause
-  (c) 2010, Google Inc.
+    Copyright 2010, Google Inc.
+    License: BSD-3-clause
 
 Manifold
-  License: Apache-2.0
-  (c) 2020-2026, The Manifold Authors
+    Copyright 2020-2026, The Manifold Authors
+    License: Apache-2.0
 
 Mbed TLS
-  License: Apache-2.0
-  (c) The Mbed TLS Contributors
+    Copyright The Mbed TLS Contributors
+    License: Apache-2.0
 
 meshoptimizer
-  License: Expat
-  (c) 2016-2026, Arseny Kapoulkine
+    Copyright 2016-2026, Arseny Kapoulkine
+    License: Expat
 
 metal-cpp
-  License: Apache-2.0
-  (c) 2024, Apple Inc.
+    Copyright 2024, Apple Inc.
+    License: Apache-2.0
 
 mingw-std-threads
-  License: BSD-2-clause
-  (c) 2016, Mega Limited
+    Copyright 2016, Mega Limited
+    License: BSD-2-clause
 
 MiniUPnP Project
-  License: BSD-3-clause
-  (c) 2005-2025, Thomas Bernard
+    Copyright 2005-2025, Thomas Bernard
+    License: BSD-3-clause
 
 MiniZip
-  License: Zlib
-  (c) 1998-2026, Gilles Vollant
-  (c) 2007-2008, Even Rouault
-  (c) 2009-2010, Mathias Svensson
+    Copyright 1998-2026, Gilles Vollant
+    Copyright 2007-2008, Even Rouault
+    Copyright 2009-2010, Mathias Svensson
+    License: Zlib
 
 bcdec
-  License: Unlicense or Expat
-  (c) 2022, Sergii Kudlai
+    Copyright 2022, Sergii Kudlai
+    License: Unlicense or Expat
 
 Fast Filtering of Reflection Probes
-  License: Expat
-  (c) 2016, Activision Publishing, Inc.
+    Copyright 2016, Activision Publishing, Inc.
+    License: Expat
 
 FastLZ
-  License: Expat
-  (c) 2005-2020, Ariya Hidayat
+    Copyright 2005-2020, Ariya Hidayat
+    License: Expat
 
 FastNoise Lite
-  License: Expat
-  (c) 2023, Jordan Peck and contributors
+    Copyright 2023, Jordan Peck and contributors
+    License: Expat
 
 libjingle
-  License: BSD-3-clause
-  (c) 2012-2013, Google Inc.
+    Copyright 2012-2013, Google Inc.
+    License: BSD-3-clause
 
 NVIDIA NVAPI (minimal excerpt)
-  License: Expat
-  (c) 2019-2022, NVIDIA Corporation
+    Copyright 2019-2022, NVIDIA Corporation
+    License: Expat
 
 OK Lab color space
-  License: Expat
-  (c) 2021, Björn Ottosson
+    Copyright 2021, Björn Ottosson
+    License: Expat
 
 Minimal PCG32 implementation
-  License: Apache-2.0
-  (c) 2014, M.E. O'Neill
+    Copyright 2014, M.E. O'Neill
+    License: Apache-2.0
 
 PolyPartition / Triangulator
-  License: Expat
-  (c) 2011-2021, Ivan Fratric and contributors
+    Copyright 2011-2021, Ivan Fratric and contributors
+    License: Expat
 
 Quite OK Audio Format
-  License: Expat
-  (c) 2023, Dominic Szablewski
+    Copyright 2023, Dominic Szablewski
+    License: Expat
 
 r128 library
-  License: Unlicense
-  (c) Alan Hickman
+    Copyright Alan Hickman
+    License: Unlicense
 
 SMAZ
-  License: BSD-3-clause
-  (c) 2006-2009, Salvatore Sanfilippo
+    Copyright 2006-2009, Salvatore Sanfilippo
+    License: BSD-3-clause
 
 SMOL-V
-  License: Unlicense or Expat
-  (c) 2016-2024, Aras Pranckevicius
+    Copyright 2016-2024, Aras Pranckevicius
+    License: Unlicense or Expat
 
 stb libraries
-  License: Unlicense or Expat
-  (c) Sean Barrett
+    Copyright Sean Barrett
+    License: Unlicense or Expat
 
 YUV2RGB
-  License: BSD-2-clause
-  (c) 2008-2011, Robin Watts
+    Copyright 2008-2011, Robin Watts
+    License: BSD-2-clause
 
 Multi-channel signed distance field generator
-  License: Expat
-  (c) 2014-2025, Viktor Chlumsky
+    Copyright 2014-2025, Viktor Chlumsky
+    License: Expat
 
 OffsetAllocator
-  License: Expat
-  (c) 2023, Sebastian Aaltonen
+    Copyright 2023, Sebastian Aaltonen
+    License: Expat
 
 OpenXR Loader
-  License: Apache-2.0
-  (c) 2020-2026, The Khronos Group Inc.
+    Copyright 2020-2026, The Khronos Group Inc.
+    License: Apache-2.0
 
 PCRE2
-  License: BSD-3-clause
-  (c) 1997-2007, University of Cambridge
-  (c) 2007-2024, Philip Hazel
-  (c) 2009-2024, Zoltan Herczeg
+    Copyright 1997-2007, University of Cambridge
+    Copyright 2007-2024, Philip Hazel
+    Copyright 2009-2024, Zoltan Herczeg
+    License: BSD-3-clause
 
 re-spirv
-  License: Expat
-  (c) 2024, renderbag and contributors
+    Copyright 2024, renderbag and contributors
+    License: Expat
 
 Recast
-  License: Zlib
-  (c) 2009, Mikko Mononen
+    Copyright 2009, Mikko Mononen
+    License: Zlib
 
 RVO2
-  License: Apache-2.0
-  (c) 2016, University of North Carolina at Chapel Hill
+    Copyright 2016, University of North Carolina at Chapel Hill
+    License: Apache-2.0
 
 SDL
-  License: Zlib
-  (c) 1997-2026, Sam Lantinga
+    Copyright 1997-2026, Sam Lantinga
+    License: Zlib
 
 hidapi
-  License: BSD-3-clause
-  (c) 2010, Alan Ott, Signal 11 Software
+    Copyright 2010, Alan Ott, Signal 11 Software
+    License: BSD-3-clause
 
 SPIRV-Cross
-  License: Apache-2.0 or Expat
-  (c) 2015-2021, Arm Limited
+    Copyright 2015-2021, Arm Limited
+    License: Apache-2.0 or Expat
 
 SPIRV-Headers
-  License: Expat
-  (c) 2015-2024, The Khronos Group Inc.
+    Copyright 2015-2024, The Khronos Group Inc.
+    License: Expat
 
 SPIRV-Reflect
-  License: Apache-2.0
-  (c) 2017-2022, Google Inc.
+    Copyright 2017-2022, Google Inc.
+    License: Apache-2.0
 
 Swappy
-  License: Apache-2.0
-  (c) 2019, The Android Open Source Project
+    Copyright 2019, The Android Open Source Project
+    License: Apache-2.0
 
 ThorVG
-  License: Expat
-  (c) 2020-2026, The ThorVG Project
+    Copyright 2020-2026, The ThorVG Project
+    License: Expat
 
 TinyEXR
-  License: BSD-3-clause
-  (c) 2014-2021, Syoyo Fujita
-  (c) 2002, Industrial Light & Magic, a division of Lucas Digital Ltd. LLC
+    Copyright 2014-2021, Syoyo Fujita
+    Copyright 2002, Industrial Light & Magic, a division of Lucas Digital Ltd. LLC
+    License: BSD-3-clause
 
 ufbx
-  License: Expat
-  (c) 2020, Samuli Raivio
+    Copyright 2020, Samuli Raivio
+    License: Expat
 
 V-HACD
-  License: BSD-3-clause
-  (c) 2011, Khaled Mamou
-  (c) 2003-2009, Erwin Coumans
+    Copyright 2011, Khaled Mamou
+    Copyright 2003-2009, Erwin Coumans
+    License: BSD-3-clause
 
 volk
-  License: Expat
-  (c) 2018-2025, Arseny Kapoulkine
+    Copyright 2018-2025, Arseny Kapoulkine
+    License: Expat
 
 Vulkan Headers
-  License: Apache-2.0
-  (c) 2015-2025, The Khronos Group Inc.
-  (c) 2015-2025, Valve Corporation
-  (c) 2015-2025, LunarG, Inc.
+    Copyright 2015-2025, The Khronos Group Inc.
+    Copyright 2015-2025, Valve Corporation
+    Copyright 2015-2025, LunarG, Inc.
+    License: Apache-2.0
 
 Vulkan Memory Allocator
-  License: Expat
-  (c) 2017-2025, Advanced Micro Devices, Inc.
+    Copyright 2017-2025, Advanced Micro Devices, Inc.
+    License: Expat
 
 Wayland core protocol
-  License: Expat
-  (c) 2008-2012, Kristian Høgsberg
-  (c) 2010-2012, Intel Corporation
-  (c) 2011, Benjamin Franzke
-  (c) 2012, Collabora, Ltd.
+    Copyright 2008-2012, Kristian Høgsberg
+    Copyright 2010-2012, Intel Corporation
+    Copyright 2011, Benjamin Franzke
+    Copyright 2012, Collabora, Ltd.
+    License: Expat
 
 Wayland protocols
-  License: Expat
-  (c) 2008-2013, Kristian Høgsberg
-  (c) 2010-2013, Intel Corporation
-  (c) 2013, Rafael Antognolli
-  (c) 2013, Jasper St. Pierre
-  (c) 2014, Jonas Ådahl
-  (c) 2014, Jason Ekstrand
-  (c) 2014-2015, Collabora, Ltd.
-  (c) 2015, Red Hat Inc.
+    Copyright 2008-2013, Kristian Høgsberg
+    Copyright 2010-2013, Intel Corporation
+    Copyright 2013, Rafael Antognolli
+    Copyright 2013, Jasper St. Pierre
+    Copyright 2014, Jonas Ådahl
+    Copyright 2014, Jason Ekstrand
+    Copyright 2014-2015, Collabora, Ltd.
+    Copyright 2015, Red Hat Inc.
+    License: Expat
 
 Mesa Wayland protocols
-  License: X11
-  (c) 2008-2011, Kristian Høgsberg
-  (c) 2010-2011, Intel Corporation
+    Copyright 2008-2011, Kristian Høgsberg
+    Copyright 2010-2011, Intel Corporation
+    License: X11
 
 Wslay
-  License: Expat
-  (c) 2011, 2012, 2015, Tatsuhiro Tsujikawa
+    Copyright 2011, 2012, 2015, Tatsuhiro Tsujikawa
+    License: Expat
 
 xatlas
-  License: Expat
-  (c) 2018-2020, Jonathan Young
-  (c) 2013, Thekla, Inc
-  (c) 2006, NVIDIA Corporation, Ignacio Castano
+    Copyright 2018-2020, Jonathan Young
+    Copyright 2013, Thekla, Inc
+    Copyright 2006, NVIDIA Corporation, Ignacio Castano
+    License: Expat
 
 zlib
-  License: Zlib
-  (c) 1995-2026, Jean-loup Gailly and Mark Adler
+    Copyright 1995-2026, Jean-loup Gailly and Mark Adler
+    License: Zlib
 
 Zstandard
-  License: BSD-3-clause
-  (c) Meta Platforms, Inc. and affiliates.
+    Copyright Meta Platforms, Inc. and affiliates.
+    License: BSD-3-clause
 
------ Apache-2.0 -----
+
+========== License texts ==========
+
+
+--- Apache-2.0 ---
+
 Apache License
 Version 2.0, January 2004
 http://www.apache.org/licenses/
@@ -721,7 +827,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 
------ BSD-2-clause -----
+--- BSD-2-clause ---
+
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
 
@@ -744,7 +851,8 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
------ BSD-3-clause -----
+--- BSD-3-clause ---
+
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions
 are met:
@@ -773,7 +881,8 @@ OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
 SUCH DAMAGE.
 
 
------ BSL-1.0 -----
+--- BSL-1.0 ---
+
 Boost Software License - Version 1.0 - August 17th, 2003
 
 Permission is hereby granted, free of charge, to any person or organization
@@ -799,7 +908,8 @@ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
------ CC0-1.0 -----
+--- CC0-1.0 ---
+
 CC0 1.0 Universal
 
 Statement of Purpose
@@ -915,7 +1025,8 @@ party to this document and has no duty or obligation with respect to this
 CC0 or use of the Work.
 
 
------ CC-BY-4.0 -----
+--- CC-BY-4.0 ---
+
 Creative Commons Attribution 4.0 International Public License
 
 By exercising the Licensed Rights (defined below), You accept and agree
@@ -1228,7 +1339,8 @@ that apply to the Licensor or You, including from the legal
 processes of any jurisdiction or authority.
 
 
------ Expat -----
+--- Expat ---
+
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
 "Software"), to deal in the Software without restriction, including
@@ -1249,7 +1361,8 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
------ glslang -----
+--- glslang ---
+
 Here, glslang proper means core GLSL parsing, HLSL parsing, and SPIR-V code
 generation. Glslang proper requires use of a number of licenses, one that covers
 preprocessing and others that covers non-preprocessing.
@@ -1391,7 +1504,8 @@ TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY OR OTHERWISE, EVEN IF
 NVIDIA HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
------ FTL -----
+--- FTL ---
+
 The FreeType Project LICENSE
 ----------------------------
 
@@ -1560,7 +1674,8 @@ Our home page can be found at
 https://freetype.org
 
 
------ HarfBuzz -----
+--- HarfBuzz ---
+
 HarfBuzz is licensed under the so-called "Old MIT" license.  Details follow.
 For parts of HarfBuzz that are licensed under different licenses see individual
 files names COPYING in subdirectories where applicable.
@@ -1601,7 +1716,8 @@ ON AN "AS IS" BASIS, AND THE COPYRIGHT HOLDER HAS NO OBLIGATION TO
 PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
 
 
------ IJG -----
+--- IJG ---
+
 The authors make NO WARRANTY or representation, either express or implied,
 with respect to this software, its quality, accuracy, merchantability, or
 fitness for a particular purpose.  This software is provided "AS IS", and you,
@@ -1638,7 +1754,8 @@ commercial products, provided that all warranty or liability claims are
 assumed by the product vendor.
 
 
------ MPL-2.0 -----
+--- MPL-2.0 ---
+
 Mozilla Public License Version 2.0
 ==================================
 
@@ -2014,7 +2131,8 @@ This Source Code Form is "Incompatible With Secondary Licenses", as
 defined by the Mozilla Public License, v. 2.0.
 
 
------ MIT-0 -----
+--- MIT-0 ---
+
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
 "Software"), to deal in the Software without restriction, including
@@ -2031,7 +2149,8 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
------ OFL-1.1 -----
+--- OFL-1.1 ---
+
 PREAMBLE
 The goals of the Open Font License (OFL) are to stimulate worldwide
 development of collaborative font projects, to support the font creation
@@ -2115,7 +2234,8 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE.
 
 
------ Unicode -----
+--- Unicode ---
+
 UNICODE LICENSE V3
 
 COPYRIGHT AND PERMISSION NOTICE
@@ -2157,7 +2277,8 @@ dealings in these Data Files or Software without prior written
 authorization of the copyright holder.
 
 
------ Unlicense -----
+--- Unlicense ---
+
 This is free and unencumbered software released into the public domain.
 
 Anyone is free to copy, modify, publish, use, compile, sell, or
@@ -2184,7 +2305,8 @@ OTHER DEALINGS IN THE SOFTWARE.
 For more information, please refer to <https://unlicense.org/>
 
 
------ WOL -----
+--- WOL ---
+
 The Wide Open License (WOL)
 
 Permission to use, copy, modify, distribute and sell this software and its
@@ -2194,7 +2316,8 @@ THIS SOFTWARE IS PROVIDED "AS IS" WITHOUT EXPRESS OR IMPLIED WARRANTY OF
 ANY KIND. See https://dspguru.com/wide-open-license/ for more information.
 
 
------ X11 -----
+--- X11 ---
+
 Permission to use, copy, modify, distribute, and sell this
 software and its documentation for any purpose is hereby granted
 without fee, provided that\n the above copyright notice appear in
@@ -2217,7 +2340,8 @@ ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
------ Zlib -----
+--- Zlib ---
+
 This software is provided 'as-is', without any express or implied
 warranty.  In no event will the authors be held liable for any damages
 arising from the use of this software.
