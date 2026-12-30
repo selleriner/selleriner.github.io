@@ -1,6 +1,6 @@
 Ages
 
-This game is made with Godot Engine and uses the Rubik font.
+This game is made with Godot Engine and uses the SN Pro font.
 
 
 ========== Godot Engine ==========
@@ -27,14 +27,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========== Rubik font (SIL Open Font License 1.1) ==========
+========== SN Pro font (SIL Open Font License 1.1) ==========
 
-Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)
+Copyright 2024 The SN Pro Project Authors (https://github.com/supernotes/sn-pro)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-https://scripts.sil.org/OFL
-
+https://openfontlicense.org
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
@@ -122,7 +121,6 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
-
 
 ========== Third-party parts of Godot Engine ==========
 
